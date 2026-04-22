@@ -36,4 +36,4 @@ Se cierra la aplicación.
 ## Postdata
 * El programa usa un bucle infinito volviendo siempre al menú hasta que elijas la opción 5.
 * En caso de elegir una opción que no esta dentro del menú, el sistema te avisará para que elijas uno válido.
-* El código tiene varios ejemplos para mostrar la correcta función de las clases y métodos para ver como funciona de visual y no por código.
+* El código tiene varios ejemplos para mostrar la correcta función de las clases y métodos para ver como funciona de visual y no por código. Se pueden borrar sin problema ya que no afecta al código.
