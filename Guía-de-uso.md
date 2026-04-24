@@ -1,5 +1,4 @@
-#Manual de Usuario
-
+# Manual de Usuario
 Bienvenido al manual del usuario para el uso del programa.
 
 Aquí se explican las funciones del programa
